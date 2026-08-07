@@ -18,6 +18,9 @@ tags:
 - [[02-面试题|02-面试题]]
 - [[03-Deep Agents人员数据质量项目实操|03-Deep Agents人员数据质量项目实操]]
 - [[04-本地数据问答Deep Agent项目拆解与面试回答|04-本地数据问答Deep Agent项目拆解与面试回答]]
+- [[05-LangChain LangGraph Deep Agents小白入门|05-LangChain LangGraph Deep Agents小白入门]]
+- [[06-官方代码小白注释版|06-官方代码小白注释版]]
+- [[07-本地Deep Agent项目文件功能梳理|07-本地Deep Agent项目文件功能梳理]]
 
 ## 推荐学习顺序
 

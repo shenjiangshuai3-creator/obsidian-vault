@@ -17,13 +17,13 @@ tags:
 
 ### 表清单（5张表）
 
-| # | 表名 | 别名 | 说明 |
-|---|------|------|------|
-| 1 | sales_influencer_coop_project | cp | 项目表 |
-| 2 | sales_influencer_coop_project_influencer | cpi | 项目-达人关联表 |
-| 3 | sales_influencer_coop_project_influencer_video | cpiv | 达人视频表 |
-| 4 | sales_influencer | si | 达人表 |
-| 5 | data_syj_talent_video | stv | 生意经视频信息表 |
+| #   | 表名                                             | 别名   | 说明       |
+| --- | ---------------------------------------------- | ---- | -------- |
+| 1   | sales_influencer_coop_project                  | cp   | 项目表      |
+| 2   | sales_influencer_coop_project_influencer       | cpi  | 项目-达人关联表 |
+| 3   | sales_influencer_coop_project_influencer_video | cpiv | 达人视频表    |
+| 4   | sales_influencer                               | si   | 达人表      |
+| 5   | data_syj_talent_video                          | stv  | 生意经视频信息表 |
 
 ### 关联关系
 
