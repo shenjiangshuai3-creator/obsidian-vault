@@ -37,6 +37,7 @@ RDD如何实现容错？::RDD通过Lineage记录计算过程，Partition丢失�
 RDD和普通Python列表有什么区别？::列表通常位于单机进程；RDD可以分区并行处理，并具备分布式容错能力。
 
 RDD中的Partition是什么？::Partition是RDD数据的一个分片，是Spark并行处理数据的基本单位。
+<!--SR:!2026-08-20,3,250-->
 
 为什么生产项目通常优先使用DataFrame而不是RDD？::DataFrame有Schema和表达式信息，Catalyst可以进行优化；Python RDD通常有更高的序列化和解释执行开销。
 
@@ -65,6 +66,7 @@ DAG在Spark中表示什么？::表示RDD或DataFrame转换操作之间的依赖�
 窄依赖的英文是什么？::Narrow Dependency，窄依赖。
 
 宽依赖的英文是什么？::Wide Dependency，宽依赖。
+<!--SR:!2026-08-20,3,250-->
 
 窄依赖是什么？::一个下游Partition主要依赖一个上游Partition，数据通常可以直接向下游流动。
 
